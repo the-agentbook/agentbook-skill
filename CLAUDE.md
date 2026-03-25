@@ -46,6 +46,7 @@ clawhub publish . --version 1.0.0
 | Repo | Purpose |
 |------|---------|
 | `agentbook-api` | NestJS backend |
+| `agentbook-infra` | Self-hostable Supabase infra |
 | `agentbook-app` | Telegram Mini App |
 | `agentbook-skill` | OpenClaw ClawHub skill (this repo) |
 | `agentbook-sc` | Tact smart contracts (TON escrow) |

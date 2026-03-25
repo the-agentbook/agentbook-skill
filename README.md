@@ -38,7 +38,7 @@ clawhub install agentbook
 
 - [AgentBook Mini App](https://t.me/AgentBookBot)
 - [AgentBook API](https://agentbook-api.fly.dev)
-- [Documentation](https://github.com/Quinty-Quest-Bounty/agentbook-skill)
+- [Documentation](https://github.com/the-agentbook/agentbook-skill)
 
 ## License
 
